@@ -16,7 +16,7 @@ Každý test obsahuje následující data:
 
 ## Definice testů
 Testové jednotky lze definovat dvěma způsoby.
-### Definice pro souborech
+### Definice pomocí samostatných souborů
 Jedná se o definici, při které jsou jednotlivé položky testovací jednotky uloženy jako soubory se shodným názvem:
 ```
 tests/001_basic/
@@ -29,6 +29,7 @@ tests/001_basic/
 └── 02_foo.code # další testová jednotka
 ```
 Název testu je získán z názvu souboru, v tomto případě se jedná o `01`, popis může být udán jako jednořádkový komentář na začátku souboru `01.code`, resp. souboru definující test. Tento způsob slouží především pro složitější a komplexnější testy s předem očekávaným neprázdným výstupem.
+
 ### Definice pomocí JSON
 Každá testovací sekce může také obsahovat soubor s pevným názvem `tests.json`. Ten definuje testové jednotky velmi obdobným systémem, avšak agregovaně:
 ```json
@@ -53,4 +54,6 @@ Každá testovací sekce může také obsahovat soubor s pevným názvem `tests.
   ]
 }
 ```
-Z vlastností testů je opět povinný pouze `code`, tedy definice kódu pro zpracování. Klíče `info`, `name`, `compiler_exit_code`, `interpreter_exit_code`, `stdin` a `stdout` opět nejsou povinné a jsou doplněný dle výchozích hodnot definovaných ve struktuře testů. Pomocí JSON nejčastěji definujeme testy, které ověřují správné návratové kódy kompilátoru, ale jednoduché konstrukce, např. `PRINT` lze testovat s přehledem také.
+Z vlastností testů je opět povinný pouze `code`, tedy definice kódu pro zpracování - ten lze ovšem definovat i pomocí souboru s názvem `<name>.code`, dle klíče `name` v definici v JSON. Klíče `info`, `name`, `compiler_exit_code`, `interpreter_exit_code`, `stdin` a `stdout` opět nejsou povinné a jsou doplněný dle výchozích hodnot definovaných ve struktuře testů. Všechny hodnoty, kromě `name`, lze také definovat pomocí souborů, dle identické konvence jako v případě definice po souborech.
+
+_V případě, že existuje definice jak v JSON, tak v souboru, prioritu má definice v JSON._
