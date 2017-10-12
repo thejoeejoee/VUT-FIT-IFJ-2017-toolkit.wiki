@@ -1,7 +1,6 @@
 ## Použití
 Celá funkce se situována do jednoho skriptu v jazyce `Python`. Pro výchozí funkci je nutno předat cestu ke spustitelnému kompilátoru jazyka `IFJ17` do jazyka `IFJcode17`, tedy například takto:
 ```bash
-$ cd VUT-FIT-IFJ-2017-tests
 $ python3 test.py ./ifj2017
 ```
 kde `./ifj2017` je cesta ke kompilátoru, tedy například `~/school/fit/ifj/ifj2017`.
