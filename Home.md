@@ -7,7 +7,7 @@ $ git clone https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests.git
 $ python3 --version
 ```
 
-## Spuštění
+## Spuštění automatických testů
 Veškeré informace ke spouštění automatických testů jsou popsány na stránce [Automatické testy](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Automatick%C3%A9-testy).
 
 ## Spolupráce
