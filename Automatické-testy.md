@@ -18,10 +18,10 @@ Ve všech případech jsou očekávané hodnoty i jejich reálné protějšky za
 Výsledek spuštění tedy poté může vypadat nějak takto:
 [![screenshot](https://ctrlv.cz/shots/2017/10/10/y5nn.png)](https://ctrlv.cz/shots/2017/10/10/y5nn.png)
 
-## Struktura testů
+### Struktura testů
 Veškeré informace k definici a struktuře testů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
 
-### Logování
+## Logy z testů
 Pro každý test spouštěč zaloguje soubor do logovací složku (výchozí `log`) výsledky z testu. Tento soubor obsahuje veškeré dostupné informace o běhu kompilátoru, jeho výstup v jazyce `IFJcode17` i veškeré informace z běhu interpretu. Soubor logu jako takový je validní zdrojový kód jazyka `IFJcode17`, lze jej tedy přidat interpretu přímo (při standardní běhu je interpretu předáno pouze to, co reálně vypíše kompilátor). Struktura zalogovaných informací je následující, myslíme, že ji není třeba dodatečně popisovat: 
 ```
 # TEST: 01
