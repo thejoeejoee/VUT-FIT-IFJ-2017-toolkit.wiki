@@ -1,6 +1,3 @@
-# Automatické testy kompilátoru jazyka IFJ2017
-Repozitář pro sbírku programů v jazyce IFJ17 a jejich předpokládaných výstupů včetně automatického spouštěče a aktuální distribuce intepretu.
-
 ## Instalace
 Spouštěč je schopen provozu na architektuře **Linux nebo Windows**, požadována je **64-bit architektura** (interpret není zadávajícími dodávána jiná architektura). Jediná závislost je interpret jazyka **`Python` ve verzi `3.4` nebo vyšší**.
 
