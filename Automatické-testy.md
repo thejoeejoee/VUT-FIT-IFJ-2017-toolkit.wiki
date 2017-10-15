@@ -16,7 +16,7 @@ Takto spuštěný skript automaticky projde implictině složku `tests` a proved
 Ve všech případech jsou očekávané hodnoty i jejich reálné protějšky zalogovány.
 
 Výsledek spuštění tedy poté může vypadat nějak takto:
-[![screenshot](https://ctrlv.cz/shots/2017/10/10/y5nn.png)](https://ctrlv.cz/shots/2017/10/10/y5nn.png)
+[![screenshot](https://ctrlv.cz/shots/2017/10/15/A6RL.png)](https://ctrlv.cz/shots/2017/10/15/A6RL.png)
 
 ### Struktura testů
 Veškeré informace k definici a struktuře testů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
