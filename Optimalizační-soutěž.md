@@ -7,3 +7,5 @@ Pro snazší vyhodnocování náročnosti vygenerovaného kódu `IFJcode17` jsme
 Interpretace tedy stála 40 za instrukce a 4 za operandy, 44 celkem.
 
 Tato výsledná hodnota je poté pod konkrétním loginem týmu odeslána na server [https://ifj.josefkolar.cz/](https://ifj.josefkolar.cz/), kde budou s postupem času vidět podrobné statistiky.
+
+![screenshot](https://ctrlv.cz/shots/2017/10/18/ZiyH.png)
