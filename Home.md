@@ -9,5 +9,8 @@ $ python3 --version
 
 Případně stáhnout přímo jako `.zip` archiv z Githubu a rozbalit do požadované složky.
 
-## Spuštění automatických testů
+## Automatické testy
 Veškeré informace ke spouštění automatických testů jsou popsány na stránce [Automatické testy](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Automatick%C3%A9-testy).
+
+### Definice testů
+Vše k definici testů a možných očekávaných stavů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
