@@ -14,3 +14,6 @@ Veškeré informace ke spouštění automatických testů jsou popsány na strá
 
 ### Definice testů
 Vše k definici testů a možných očekávaných stavů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
+
+## Optimalizační soutěž
+Automatické testy zvládnou po úspěšném otestování funkce i vygenerovaný kód provést a jeho cenu poté zaevidovat do [optimalizační soutěže](https://ifj.josefkolar.cz/). Vše o počítání ceny naleznete na stránce o [Optimalizační soutěži](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Optimaliza%C4%8Dn%C3%AD-sout%C4%9B%C5%BE).
