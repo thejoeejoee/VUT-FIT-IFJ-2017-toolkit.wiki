@@ -12,6 +12,8 @@ Případně stáhnout přímo jako `.zip` archiv z Githubu a rozbalit do požado
 ## Automatické testy
 Veškeré informace ke spouštění automatických testů jsou popsány na stránce [Automatické testy](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Automatick%C3%A9-testy).
 
+[![screenshot](https://ctrlv.cz/shots/2017/10/15/A6RL.png)](https://ctrlv.cz/shots/2017/10/15/A6RL.png)
+
 ### Definice testů
 Vše k definici testů a možných očekávaných stavů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
 
@@ -20,3 +22,5 @@ Automatické testy zvládnou po úspěšném otestování funkce i vygenerovaný
 
 ## Syntax highlight pro Sublime text 2/3
 Vše ke zvýrazňování syntaxe v editoru Sublime Text 2/3, včetně automatické instalace, naleznete v repozitáři [https://github.com/SonyPony/IFJCode2017-syntax-highlight](https://github.com/SonyPony/IFJCode2017-syntax-highlight).
+
+![Example in Monokai](https://ctrlv.cz/shots/2017/10/05/3BW5.png)
