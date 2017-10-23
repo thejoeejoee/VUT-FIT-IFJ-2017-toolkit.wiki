@@ -69,7 +69,7 @@ V případě, že test požaduje zapnuté některé z rozšířeních, lze toto 
 ```
 
 Případně lze také definovat testy požadované pro celou sekci:
-```
+```json
 {
   "tests": [...],
   "extensions": ["BOOLOP"]
