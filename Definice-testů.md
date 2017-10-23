@@ -69,9 +69,11 @@ V případě, že test požaduje zapnuté některé z rozšířeních, lze toto 
 ```
 
 Případně lze také definovat testy požadované pro celou sekci:
+```
 {
   "tests": [...],
   "extensions": ["BOOLOP"]
 }
+```
 
 K aktivování těchto testů je poté potřeba předat cestu k souboru `rozsireni`, dle dokumentace ke spouštěči.
