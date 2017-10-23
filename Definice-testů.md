@@ -57,3 +57,21 @@ Každá testovací sekce může také obsahovat soubor s pevným názvem `tests.
 Z vlastností testů je opět povinný pouze `code`, tedy definice kódu pro zpracování - ten lze ovšem definovat i pomocí souboru s názvem `<name>.code`, dle klíče `name` v definici v JSON. Klíče `info`, `name`, `compiler_exit_code`, `interpreter_exit_code`, `stdin` a `stdout` opět nejsou povinné a jsou doplněný dle výchozích hodnot definovaných ve struktuře testů. Všechny hodnoty, kromě `name`, lze také definovat pomocí souborů, dle identické konvence jako v případě definice po souborech.
 
 _V případě, že existuje definice jak v JSON, tak v souboru, prioritu má definice v JSON._
+
+### Požadovaná rozšíření
+V případě, že test požaduje zapnuté některé z rozšířeních, lze toto definovat přímo v definice testu, tedy například takto: 
+```json
+{
+    "name": "07",
+    "stdout": " 753",
+    "extensions": ["IFTHEN"]
+}
+```
+
+Případně lze také definovat testy požadované pro celou sekci:
+{
+  "tests": [...],
+  "extensions": ["BOOLOP"]
+}
+
+K aktivování těchto testů je poté potřeba předat cestu k souboru `rozsireni`, dle dokumentace ke spouštěči.
