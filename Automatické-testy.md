@@ -57,12 +57,19 @@ CALL scope
 LABEL scope  
 ```
 
+### Aktivovaná rozšíření
+Některé testy definují svoji závislost na specifickém rozšíření. Spouštěč je schopen automaticky tyto testy povolit v případě předané cestě k souboru `rozsireni` ve formátu dle zadání projektu. Spouštět lze s rozšířením například takto:
+```bash
+$ python3 test.py -e ~/projects/IFJ-VUT-BIT-2017-2018/rozsireni ~/projects/IFJ-VUT-BIT-2017-2018/cmake-build-debug/ifj2017
+```
+
 ### Konfigurace spouštění
 Spouštěč testů lze dále také konfigurovat pomocí příkazové řádky, viz nápověda po zadání argumentu `-h`:
 ```bash
-./test.py -h 
-usage: test.py [-h] [-i INTERPRETER] [-d TESTS_DIR] [-l LOG_DIR]
-               [--command-timeout COMMAND_TIMEOUT]
+thejoeejoee@selene:~/projects/VUT-FIT-IFJ-2017-tests$ python3 test.py -h
+usage: test.py [-h] [-i INTERPRETER] [-e EXTENSIONS_FILE] [-d TESTS_DIR]
+               [-l LOG_DIR] [--benchmark-url-target BENCHMARK_URL_TARGET]
+               [--command-timeout COMMAND_TIMEOUT] [--no-colors]
                compiler
 
 Automatic test cases runner for IFJ17 compiler.
@@ -74,12 +81,17 @@ optional arguments:
   -h, --help            show this help message and exit
   -i INTERPRETER, --interpreter INTERPRETER
                         path to IFJ17 interpreter binary
+  -e EXTENSIONS_FILE, --extensions-file EXTENSIONS_FILE
+                        path to file with extensions 'rozsireni'
   -d TESTS_DIR, --tests-dir TESTS_DIR
                         path to folder with tests to run
   -l LOG_DIR, --log-dir LOG_DIR
                         path to folder with logs
+  --benchmark-url-target BENCHMARK_URL_TARGET
+                        target hostname to send benchmark results
   --command-timeout COMMAND_TIMEOUT
                         maximal timeout for compiler and interpreter
+  --no-colors           disable colored output (for Windows CMD etc.)
 
 Authors: Josef Kolář (xkolar71, @thejoeejoee), Son Hai Nguyen (xnguye16,
 @SonyPony), GNU GPL v3, 2017
