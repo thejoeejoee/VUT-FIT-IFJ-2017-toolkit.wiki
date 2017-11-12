@@ -26,7 +26,7 @@ Nejdůležitějšími nástroji IDE jsou intellisense a vyhledávání v kódu.
 
 ### Intellisense
 Nápovědu zobrazíme klávesovou zkratkou `Ctrl + Space`. Nápověda obsahuje všechny instrukce, typy i všechny identifikátory doposud vytvořených proměnných.
-![](https://ctrlv.cz/shots/2017/11/12/Zd6T.png)
+![](https://ctrlv.cz/shots/2017/11/12/y2sT.png)
 
 ### Vyhledávání v kódu
 Panel vyhledávání zobrazíme klávesovou zkratkou `Ctrl + F` a můžeme ho ukončit klávesou `Esc`.
