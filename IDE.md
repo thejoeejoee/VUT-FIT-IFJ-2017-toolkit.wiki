@@ -15,11 +15,11 @@ Jak již je zobrazeno v nápovědě, program lze spustit klávesou `F5` nebo kli
 
 ## Debug
 Program lze také krokovat. Kliknutím na číslo řádku v levé části textového editoru, přidáme/odstraníme breakpoint. Pro spuštění debugu musíme kliknout na druhé tlačítko v levé liště IDE. Poté se zobrazí přehled všech proměnných, rámců a datového zásobníku. Program následně můžeme krokovat tlačítky, které jsou umístěny v liště nad konzolí, či klávesovými zkratkami `F5`(skok na další breakpoint), `F6`(skok na další řádek).
-![](https://ctrlv.cz/shots/2017/11/12/Qreg.png)
+![](https://ctrlv.cz/shots/2017/11/12/AzTu.png)
 
 ### Call stack
 `Call stack` zobrazuje řádky, z kterých se volali zanořené funkce. Po kliknutí na daný řádek v okně `Call stack` se dočasně zvýrazní daný řádek.
-![](https://ctrlv.cz/shots/2017/11/12/XzBt.png)
+![](https://ctrlv.cz/shots/2017/11/12/r4wJ.png)
 
 ## Nástroje
 Nejdůležitějšími nástroji IDE jsou intellisense a vyhledávání v kódu.
