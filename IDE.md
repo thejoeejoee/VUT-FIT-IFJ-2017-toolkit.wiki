@@ -1,3 +1,6 @@
+## Úvod
+Toto integrované prostředí umožňuje debugování a spouštění kódu napsaném v jazyce `IFJ2017`
+
 ## Spuštění
 IDE lze spustit takto
 ```bash
