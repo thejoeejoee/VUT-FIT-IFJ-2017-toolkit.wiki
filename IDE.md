@@ -21,5 +21,13 @@ Program lze také krokovat. Kliknutím na číslo řádku v levé části textov
 `Call stack` zobrazuje řádky, z kterých se volali zanořené funkce. Po kliknutí na daný řádek v okně `Call stack` se dočasně zvýrazní daný řádek.
 ![](https://ctrlv.cz/shots/2017/11/12/XzBt.png)
 
-
 ## Nástroje
+Nejdůležitějšími nástroji IDE jsou intellisense a vyhledávání v kódu.
+
+### Intellisense
+Nápovědu zobrazíme klávesovou zkratkou `Ctrl + Space`. Nápověda obsahuje všechny instrukce, typy i všechny identifikátory doposud vytvořených proměnných.
+![](https://ctrlv.cz/shots/2017/11/12/Zd6T.png)
+
+### Vyhledávání v kódu
+Panel vyhledávání zobrazíme klávesovou zkratkou `Ctrl + F` a můžeme ho ukončit klávesou `Esc`.
+![](https://ctrlv.cz/shots/2017/11/12/bEcI.png)
