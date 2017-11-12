@@ -1,5 +1,5 @@
 ## Úvod
-Toto integrované prostředí umožňuje krokování a spouštění kódu napsaném v jazyce `IFJ2017`. Slouží především pro usnadnění analýzy vygenerovaného kódu kompilátorem jazyka `FreeBasicu` do jazyka `IFJ2017`.
+Toto integrované prostředí umožňuje krokování a spouštění kódu napsaném v jazyce `IFJcode17`. Slouží především pro usnadnění analýzy vygenerovaného kódu kompilátorem jazyka `IFJ17` do jazyka `IFJcode17`.
 
 ## Spuštění IDE
 IDE lze spustit takto
