@@ -22,6 +22,7 @@ Automatické testy zvládnou po úspěšném otestování funkce i vygenerovaný
 
 ## IDE pro jazyk IFJ2017
 Veškeré ovládací prvky jsou popsány na stránce [IDE](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-toolkit/wiki/IDE).
+[![screenshot](https://ctrlv.cz/shots/2017/11/12/c1q5.png)](https://ctrlv.cz/shots/2017/11/12/c1q5.png)
 
 ## Syntax highlight pro Sublime text 2/3
 Vše ke zvýrazňování syntaxe v editoru Sublime Text 2/3, včetně automatické instalace, naleznete v repozitáři [https://github.com/SonyPony/IFJCode2017-syntax-highlight](https://github.com/SonyPony/IFJCode2017-syntax-highlight).
