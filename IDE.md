@@ -30,4 +30,4 @@ Nápovědu zobrazíme klávesovou zkratkou `Ctrl + Space`. Nápověda obsahuje v
 
 ### Vyhledávání v kódu
 Panel vyhledávání zobrazíme klávesovou zkratkou `Ctrl + F` a můžeme ho ukončit klávesou `Esc`.
-![](https://ctrlv.cz/shots/2017/11/12/bEcI.png)
+![](https://ctrlv.cz/shots/2017/11/12/DdHg.png)
