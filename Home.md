@@ -21,7 +21,7 @@ Vše k definici testů a možných očekávaných stavů lze nalézt na stránce
 Automatické testy zvládnou po úspěšném otestování funkce i vygenerovaný kód provést a jeho cenu poté zaevidovat do [optimalizační soutěže](https://ifj.josefkolar.cz/). Vše o počítání ceny naleznete na stránce o [Optimalizační soutěži](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Optimaliza%C4%8Dn%C3%AD-sout%C4%9B%C5%BE).
 
 ## IDE pro jazyk ifj 2017
-Veškeré ovládací prvky jsou popsány na stránce [IDE](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-toolkit/wiki/IDE)
+Veškeré ovládací prvky jsou popsány na stránce [IDE](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-toolkit/wiki/IDE).
 
 ## Syntax highlight pro Sublime text 2/3
 Vše ke zvýrazňování syntaxe v editoru Sublime Text 2/3, včetně automatické instalace, naleznete v repozitáři [https://github.com/SonyPony/IFJCode2017-syntax-highlight](https://github.com/SonyPony/IFJCode2017-syntax-highlight).
