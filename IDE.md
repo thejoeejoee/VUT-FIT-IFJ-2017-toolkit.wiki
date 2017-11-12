@@ -2,7 +2,7 @@
 Toto integrované prostředí umožňuje krokování a spouštění kódu napsaném v jazyce `IFJ2017`. Slouží především pro usnadnění analýzy vygenerovaného kódu kompilátorem jazyka `FreeBasicu` do jazyka `IFJ2017`.
 
 ## Spuštění IDE
-IDE lze spustit takto
+IDE lze spustit následujícím způsobem:
 ```bash
 $ python3 ifj2017/ide/main.py 
 ```
