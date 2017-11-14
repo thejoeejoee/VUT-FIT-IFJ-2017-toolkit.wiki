@@ -28,7 +28,7 @@ Program lze také krokovat. Kliknutím na číslo řádku v levé části textov
 ## Nástroje
 Nejdůležitějšími nástroji IDE jsou automatické napovídání a vyhledávání v kódu.
 
-### Intellisense
+### Automatické doplňování
 Nápovědu zobrazíme klávesovou zkratkou `Ctrl + Space`. Nápověda obsahuje všechny instrukce, typy i všechny identifikátory doposud vytvořených proměnných.
 
 [![screenshot](https://ctrlv.cz/shots/2017/11/12/y2sT.png)](https://ctrlv.cz/shots/2017/11/12/y2sT.png)
