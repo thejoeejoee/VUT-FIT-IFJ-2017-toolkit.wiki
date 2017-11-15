@@ -1,7 +1,7 @@
 ## Instalace
 Spouštěč je schopen provozu na architektuře **Linux nebo Windows**, požadována je **64-bit architektura** (interpret `ic17int` není zadávajícími dodáván pod jinou architekturou). Jediná závislost je interpret jazyka **`Python` ve verzi `3.4` nebo vyšší**.
 
-Spouštěč lze nainstalovat pomocí standardního nástroje `git`
+Spouštěč lze nainstalovat pomocí nástroje `pip`
 ```bash
 $ pip install IFJcode17-toolkit
 ```
