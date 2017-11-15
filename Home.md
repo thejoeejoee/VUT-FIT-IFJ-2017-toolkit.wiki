@@ -3,8 +3,7 @@ Spouštěč je schopen provozu na architektuře **Linux nebo Windows**, požadov
 
 Spouštěč lze nainstalovat pomocí standardního nástroje `git`
 ```bash
-$ git clone https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests.git
-$ python3 --version
+$ pip install IFJcode17-toolkit
 ```
 
 Případně stáhnout přímo jako `.zip` archiv z Githubu a rozbalit do požadované složky.
