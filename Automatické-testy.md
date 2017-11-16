@@ -66,11 +66,13 @@ $ python3 test.py -e ~/projects/IFJ-VUT-BIT-2017-2018/rozsireni ~/projects/IFJ-V
 ### Konfigurace spouštění
 Spouštěč testů lze dále také konfigurovat pomocí příkazové řádky, viz nápověda po zadání argumentu `-h`:
 ```bash
-thejoeejoee@selene:~/projects/VUT-FIT-IFJ-2017-tests$ python3 test.py -h
-usage: test.py [-h] [-i INTERPRETER] [-e EXTENSIONS_FILE] [-d TESTS_DIR]
-               [-l LOG_DIR] [--benchmark-url-target BENCHMARK_URL_TARGET]
-               [--command-timeout COMMAND_TIMEOUT] [--no-colors]
-               compiler
+thejoeejoee@selene:~/projects/IFJ-VUT-BIT-2017-2018/cmake-build-debug$ ifjcode17-tests -h
+usage: ifjcode17-tests [-h] [-i INTERPRETER] [-e EXTENSIONS_FILE] [-v]
+                       [-d TESTS_DIR] [-l LOG_DIR] [-t TOKEN_FILE]
+                       [--benchmark-url-target BENCHMARK_URL_TARGET]
+                       [--command-timeout COMMAND_TIMEOUT] [--no-colors]
+                       [--no-stdout-diff]
+                       compiler
 
 Automatic test cases runner for IFJ17 compiler.
 
@@ -83,15 +85,19 @@ optional arguments:
                         path to IFJ17 interpreter binary
   -e EXTENSIONS_FILE, --extensions-file EXTENSIONS_FILE
                         path to file with extensions 'rozsireni'
+  -v, --verbose         enable verbose output
   -d TESTS_DIR, --tests-dir TESTS_DIR
                         path to folder with tests to run
   -l LOG_DIR, --log-dir LOG_DIR
                         path to folder with logs
+  -t TOKEN_FILE, --token-file TOKEN_FILE
+                        path to token file (default .TOKEN in log dir)
   --benchmark-url-target BENCHMARK_URL_TARGET
                         target hostname to send benchmark results
   --command-timeout COMMAND_TIMEOUT
                         maximal timeout for compiler and interpreter
   --no-colors           disable colored output (for Windows CMD etc.)
+  --no-stdout-diff      disable stdout log by difflib
 
 Authors: Josef Kolář (xkolar71, @thejoeejoee), Son Hai Nguyen (xnguye16,
 @SonyPony), GNU GPL v3, 2017
