@@ -4,7 +4,7 @@ Toto integrované prostředí umožňuje krokování a spouštění kódu napsan
 ## Spuštění IDE
 IDE lze spustit následujícím způsobem:
 ```bash
-$ python3 ifj2017/ide/main.py 
+$ ifjcode17-ide 
 ```
 Následně se zobrazí okno IDE se zobrazenou nápovědou.
 
