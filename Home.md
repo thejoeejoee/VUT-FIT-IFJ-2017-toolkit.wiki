@@ -1,5 +1,5 @@
 ## Instalace
-Spouštěč je schopen provozu na architektuře **Linux nebo Windows**, požadována je **64-bit architektura** (interpret `ic17int` není zadávajícími dodáván pod jinou architekturou). Jediná závislost je interpret jazyka **`Python` ve verzi `3.4` nebo vyšší**.
+Spouštěč je schopen provozu ve **Windows** či **Linux kompatibilním** systému, požadována je **64-bit architektura** (interpret `ic17int` není zadávajícími dodáván pod jinou architekturou). Jediná závislost je interpret jazyka **`Python` ve verzi `3.4` nebo vyšší**.
 
 Spouštěč lze nainstalovat pomocí nástroje `pip` (ve verzi pro Python 3) - **doporučená varianta**:
 ```
