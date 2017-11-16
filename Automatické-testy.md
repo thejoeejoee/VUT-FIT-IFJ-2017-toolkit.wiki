@@ -1,10 +1,11 @@
 ## Použití
 Celá funkce se situována do jednoho skriptu v jazyce `Python`. Pro výchozí funkci je nutno předat cestu ke spustitelnému kompilátoru jazyka `IFJ17` do jazyka `IFJcode17`, tedy například takto:
 ```bash
-$ python3 test.py ./ifj2017
+$ ifjcode17-tests ./ifj2017
 ```
 kde `./ifj2017` je cesta ke kompilátoru, tedy například `~/school/fit/ifj/ifj2017`.
-Takto spuštěný skript automaticky projde implictině složku `tests` a provede následující sekvenci příkazů (viz struktura testů níže):
+Takto spuštěný skript automaticky projde všechny dostupné testovací jednotky a provede následující sekvenci příkazů (viz struktura testů níže):
+0. přeskočí testy, které vyžadují rozšíření, které není aktivováno
 1. pomocí předaného kompilátoru spustí kompilaci testovaného kódu v jazyce `IFJ17` do jazyka `IFJcode17`
 2. zkontroluje návratovou hodnotu
 3. v případě, že je navrácená nebo očekávaná hodnota kompilátoru nenulová, je běh testu ukončen
@@ -22,7 +23,11 @@ Výsledek spuštění tedy poté může vypadat nějak takto:
 Veškeré informace k definici a struktuře testů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
 
 ## Logy z testů
-Pro každý test spouštěč zaloguje soubor do logovací složku (výchozí `log`) výsledky z testu. Tento soubor obsahuje veškeré dostupné informace o běhu kompilátoru, jeho výstup v jazyce `IFJcode17` i veškeré informace z běhu interpretu. Soubor logu jako takový je validní zdrojový kód jazyka `IFJcode17`, lze jej tedy přidat interpretu přímo (při standardní běhu je interpretu předáno pouze to, co reálně vypíše kompilátor). Struktura zalogovaných informací je následující, myslíme, že ji není třeba dodatečně popisovat: 
+Pro každý test spouštěč vytvoří log s všemi dostupnými informacemi z běhu testu. Tento log obsahuje veškeré dostupné informace o běhu kompilátoru, jeho výstup v jazyce `IFJcode17` i veškeré informace z běhu interpretu.
+
+**Umístění těchto testů se řídí cestou k předanému kompilátoru, na jeho úrovni je vytvořena složka `log`, do které jsou dle sekcí tyto logy ukládány.** Umístění složky lze konfigurovat podle parametru příkazové řádky, viz níže.
+
+Soubor logu jako **takový je validní zdrojový kód jazyka** `IFJcode17`, lze jej tedy přidat interpretu přímo (při standardní běhu je interpretu předáno pouze to, co reálně skutečně vygeneroval kompilátor). Struktura zalogovaných informací je následující, myslíme, že ji není třeba dodatečně popisovat: 
 ```
 # TEST: 01
 # INFO: Basic test for scope without any statements.
@@ -58,10 +63,7 @@ LABEL scope
 ```
 
 ### Aktivovaná rozšíření
-Některé testy definují svoji závislost na specifickém rozšíření. Spouštěč je schopen automaticky tyto testy povolit v případě předané cestě k souboru `rozsireni` ve formátu dle zadání projektu. Spouštět lze s rozšířením například takto:
-```bash
-$ python3 test.py -e ~/projects/IFJ-VUT-BIT-2017-2018/rozsireni ~/projects/IFJ-VUT-BIT-2017-2018/cmake-build-debug/ifj2017
-```
+Některé testy mohou definovat svoji závislost na specifickém rozšíření. Spouštěč **automaticky hledá soubor `rozsireni`** ve složce kompilátoru, o složku výše a ještě jednou o složku výše. Cestu lze také předat pomocí argumentu příkazové řádky, viz níže. V případě, že je soubor nalezen, jsou z něj **načtena aktivovaná rozšíření**, dle kterých jsou následně spouštěny testy.
 
 ### Konfigurace spouštění
 Spouštěč testů lze dále také konfigurovat pomocí příkazové řádky, viz nápověda po zadání argumentu `-h`:
