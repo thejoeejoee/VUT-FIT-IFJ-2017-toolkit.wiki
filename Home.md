@@ -1,12 +1,22 @@
 ## Instalace
 Spouštěč je schopen provozu na architektuře **Linux nebo Windows**, požadována je **64-bit architektura** (interpret `ic17int` není zadávajícími dodáván pod jinou architekturou). Jediná závislost je interpret jazyka **`Python` ve verzi `3.4` nebo vyšší**.
 
-Spouštěč lze nainstalovat pomocí nástroje `pip`
-```bash
+Spouštěč lze nainstalovat pomocí nástroje `pip` (ve verzi pro Python 3) - **doporučená varianta**:
+```
 $ pip install IFJcode17-toolkit
 ```
 
-Případně stáhnout přímo jako `.zip` archiv z Githubu a rozbalit do požadované složky.
+Lze také instalovat manuálně:
+```
+$ git clone https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-toolkit.git ifjcode17-toolkit
+$ cd ifjcode17-toolkit
+$ python3 setup.py install
+```
+### Aktualizace
+Aktualizovat balíček na nejnovější verzi s opravenými chybami a novými testy je možno také pomocí nástroje pip:
+```
+$ pip install --upgrade IFJcode17-toolkit
+```
 
 ## Automatické testy
 Veškeré informace ke spouštění automatických testů jsou popsány na stránce [Automatické testy](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Automatick%C3%A9-testy).
