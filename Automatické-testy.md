@@ -19,6 +19,14 @@ Ve všech případech jsou očekávané hodnoty i jejich reálné protějšky za
 Výsledek spuštění tedy poté může vypadat nějak takto:
 [![screenshot](https://ctrlv.cz/shots/2017/10/15/A6RL.png)](https://ctrlv.cz/shots/2017/10/15/A6RL.png)
 
+### Selekce testů ke spuštění
+Testy lze spouštět na základě selekce pomocí wildcards. Je možné vybírat celé sekce, a to buď číselnými kódy, nebo jejich názvy a v rámci sekcí i jednotlivé testy pomocí číselného kódu. Lze zadat 0..n wildcardů, přičemž se oddělují mezerou a vztah mezi nimi odpovídá logickému OR.
+
+Příklad:
+- `01` nebo `basic` vybere celou sekci `01_basic`
+- `01/01` nebo `basic/01` vybere test `01` v sekci `01_basic`
+
+
 ### Struktura testů
 Veškeré informace k definici a struktuře testů lze nalézt na stránce [Definice testů](https://github.com/thejoeejoee/VUT-FIT-IFJ-2017-tests/wiki/Definice-test%C5%AF).
 
@@ -75,6 +83,7 @@ usage: ifjcode17-tests [-h] [-i INTERPRETER] [-e EXTENSIONS_FILE] [-v]
                        [--command-timeout COMMAND_TIMEOUT] [--no-colors]
                        [--no-stdout-diff]
                        compiler
+                       [wildcards]
 
 Automatic test cases runner for IFJ17 compiler.
 
