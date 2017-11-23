@@ -5,6 +5,10 @@ Spouštěč lze nainstalovat pomocí nástroje `pip` (ve verzi pro Python 3) - *
 ```
 $ pip install IFJcode17-toolkit
 ```
+popřípadě
+```
+$ pip3 install IFJcode17-toolkit
+```
 
 Lze také instalovat manuálně:
 ```
