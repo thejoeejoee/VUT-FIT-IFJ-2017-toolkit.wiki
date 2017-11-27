@@ -5,6 +5,7 @@ $ ifjcode17-tests ./ifj2017
 ```
 kde `./ifj2017` je cesta ke kompilátoru, tedy například `~/school/fit/ifj/ifj2017`.
 Takto spuštěný skript automaticky projde všechny dostupné testovací jednotky a provede následující sekvenci příkazů (viz struktura testů níže):
+
 0. _přeskočí_ testy, které vyžadují rozšíření, které není aktivováno
 1. pomocí předaného kompilátoru **spustí kompilaci** testovaného kódu v jazyce `IFJ17` do jazyka `IFJcode17`
 2. zkontroluje **návratovou hodnotu**
